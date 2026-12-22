@@ -1,345 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#0b0f19">
-<title>MaxCut Field Pro — Engineering & I&C Suite</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaxCut Admin Keygen</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-body{background:#0b0f19;color:#f1f5f9;min-height:100vh;display:flex;flex-direction:column}
-header{background:#111827;border-bottom:1px solid #1e293b;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-.logo{font-weight:900;font-size:18px;color:#38bdf8}.logo span{background:#0284c7;color:#fff;font-size:10px;padding:2px 6px;border-radius:4px;margin-left:4px}
-.hdr-btns{display:flex;gap:6px}.btn-sm{background:#1e293b;border:1px solid #334155;color:#e2e8f0;padding:6px 10px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer}
-.btn-export{background:#059669;border-color:#10b981;color:#fff}
-.nav-tabs{display:flex;background:#111827;border-bottom:1px solid #1e293b;padding:6px 12px;gap:8px}
-.nav-tab{flex:1;padding:9px;border:none;border-radius:8px;background:#0b0f19;color:#94a3b8;font-weight:800;font-size:13px;cursor:pointer}
-.nav-tab.active{background:#0284c7;color:#fff}
-.container{padding:14px;max-width:540px;width:100%;margin:0 auto;flex:1}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
-.stat-card{background:#111827;border:1px solid #1e293b;border-radius:12px;padding:10px;text-align:center}
-.stat-num{font-size:20px;font-weight:900;color:#38bdf8}.stat-lbl{font-size:11px;color:#94a3b8;text-transform:uppercase;margin-top:2px}
-.card{background:#111827;border:1px solid #1e293b;border-radius:14px;padding:14px;margin-bottom:14px}
-.card h3{font-size:13px;color:#38bdf8;margin-bottom:10px;text-transform:uppercase}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
-input,select,textarea{width:100%;padding:10px 12px;background:#0b0f19;border:1px solid #334155;border-radius:8px;color:#fff;font-size:14px}
-textarea{resize:none;height:56px;margin-bottom:8px}
-.photo-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.btn-photo{flex:1;padding:10px;background:#1e293b;border:1px dashed #38bdf8;border-radius:8px;color:#38bdf8;font-size:13px;font-weight:700;cursor:pointer;text-align:center}
-#preview-thumb{width:44px;height:44px;border-radius:8px;object-fit:cover;border:1px solid #38bdf8;display:none}
-.btn-add{width:100%;padding:12px;background:linear-gradient(135deg,#0284c7,#2563eb);border:none;border-radius:10px;color:#fff;font-size:15px;font-weight:800;cursor:pointer}
-.calc-res{background:#0b0f19;border:1px solid #0284c7;border-radius:10px;padding:12px;margin-top:8px;text-align:center;font-size:15px;font-weight:800;color:#38bdf8}
-.filter-bar{display:flex;gap:6px;margin-bottom:12px}
-.f-btn{flex:1;padding:8px;background:#111827;border:1px solid #1e293b;border-radius:8px;color:#94a3b8;font-size:12px;font-weight:700;cursor:pointer}
-.f-btn.active{border-color:#38bdf8;color:#38bdf8;background:#0f172a}
-.item{background:#111827;border-left:4px solid #f59e0b;border:1px solid #1e293b;border-left-width:4px;border-radius:10px;padding:12px;margin-bottom:10px}
-.item.closed{border-left-color:#10b981;opacity:.85}
-.item-body{display:flex;gap:10px;align-items:flex-start}.item-content{flex:1}
-.item-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
-.tag-title{font-weight:800;font-size:15px;color:#fff}.sys-badge{font-size:11px;background:#1e293b;color:#38bdf8;padding:2px 8px;border-radius:6px;font-weight:700}
-.item-note{font-size:13px;color:#cbd5e1;margin-bottom:6px}
-.item-photo{width:64px;height:64px;border-radius:8px;object-fit:cover;border:1px solid #334155;cursor:pointer}
-.item-foot{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#64748b;margin-top:6px;padding-top:6px;border-top:1px solid #1e293b}
-.status-toggle{padding:4px 10px;border-radius:6px;border:none;font-weight:700;font-size:11px;cursor:pointer}
-.st-open{background:rgba(245,158,11,.2);color:#fbbf24}.st-closed{background:rgba(16,185,129,.2);color:#34d399}
-#photo-viewer{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9998;display:none;flex-direction:column;justify-content:center;align-items:center;padding:16px}
-#photo-viewer.open{display:flex}#photo-viewer img{max-width:100%;max-height:80vh;border-radius:12px;border:2px solid #38bdf8}
-#photo-viewer button{margin-top:16px;padding:10px 24px;background:#ef4444;border:none;border-radius:8px;color:#fff;font-weight:700}
-#lock-screen{position:fixed;inset:0;background:#07090e;z-index:9999;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:18px;text-align:center;overflow-y:auto}
-#lock-screen.unlocked{display:none}
-.lock-box{background:#111827;border:1px solid #ef4444;border-radius:18px;padding:20px;max-width:400px;width:100%;box-shadow:0 0 40px rgba(239,68,68,.25)}
-.lock-box h2{color:#f87171;font-size:18px;margin:6px 0}
-.lock-box p{color:#cbd5e1;font-size:12.5px;line-height:1.4;margin-bottom:10px}
-.owner-card{background:#0b0f19;border:1px solid #38bdf8;padding:8px 10px;border-radius:10px;font-size:11.5px;color:#94a3b8;margin-bottom:10px}
-.owner-card b{color:#38bdf8;display:block;margin-bottom:2px;font-size:12.5px}
-.device-badge{background:#1e293b;border:1px dashed #fbbf24;border-radius:10px;padding:8px;margin-bottom:10px}
-.device-badge span{display:block;font-size:10.5px;color:#94a3b8;text-transform:uppercase}
-.device-badge strong{font-size:20px;color:#fbbf24;letter-spacing:2px}
-.req-input{text-align:center;margin-bottom:8px;border-color:#475569;padding:9px;font-size:13.5px}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
-.btn-req{display:flex;align-items:center;justify-content:center;gap:5px;padding:11px 6px;border-radius:10px;border:none;font-weight:800;font-size:12.5px;color:#fff;cursor:pointer}
-.btn-tg{background:#0088cc}.btn-wa{background:#16a34a}
-.key-section{border-top:1px solid #1e293b;padding-top:10px}
-.key-input{text-align:center;font-weight:800;letter-spacing:1.5px;margin-bottom:8px;text-transform:uppercase;border-color:#10b981}
-.btn-unlock{width:100%;padding:12px;background:linear-gradient(135deg,#059669,#10b981);border:none;border-radius:10px;color:#fff;font-weight:800;font-size:14px;cursor:pointer}
+  body { background: #07090e; color: #fff; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; padding: 20px; }
+  .box { background: #111827; border: 2px solid #fbbf24; border-radius: 16px; padding: 24px; max-width: 360px; width: 100%; text-align: center; }
+  h2 { color: #fbbf24; margin-bottom: 14px; font-size: 18px; }
+  input { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #334155; background: #0b0f19; color: #fff; font-size: 18px; text-align: center; text-transform: uppercase; margin-bottom: 12px; }
+  button { width: 100%; padding: 14px; background: #10b981; border: none; border-radius: 10px; color: #fff; font-size: 16px; font-weight: bold; cursor: pointer; }
+  .res { margin-top: 16px; padding: 14px; background: #0b0f19; border: 1px dashed #38bdf8; border-radius: 10px; font-size: 22px; font-weight: 900; color: #38bdf8; letter-spacing: 2px; }
 </style>
 </head>
 <body>
-
-<div id="lock-screen">
-  <div class="lock-box">
-    <div style="font-size:34px">🛡️</div>
-    <h2>LICENSED ENGINEERING SUITE</h2>
-    <p id="lock-msg">Send your <b>Device ID</b> to the owner to purchase your personal activation key.</p>
-    <div class="owner-card">
-      <b>MUHAMMETGURBANOV ISHANGULY ANNABERDIYEVICH</b>
-      Sole Owner &amp; Lead Technical Developer
-    </div>
-    <div class="device-badge">
-      <span>Your Permanent Device ID</span>
-      <strong id="device-id-display">MC-0000</strong>
-    </div>
-    <input type="text" id="requester-name" class="req-input" placeholder="1. Enter Your Name / Position">
-    <div class="contact-grid">
-      <button class="btn-req btn-tg" onclick="requestAllowance('tg')">✈️ Ask via Telegram</button>
-      <button class="btn-req btn-wa" onclick="requestAllowance('wa')">💬 Ask via WhatsApp</button>
-    </div>
-    <div class="key-section">
-      <input type="text" id="personal-key-in" class="key-input" placeholder="2. ENTER YOUR PERSONAL KEY">
-      <button class="btn-unlock" onclick="activatePersonalKey()">🔓 ACTIVATE THIS DEVICE</button>
-    </div>
-  </div>
+<div class="box">
+  <h2>🔑 MaxCut Key Generator</h2>
+  <input type="text" id="dev-id" placeholder="Введите MC-XXXX">
+  <button onclick="gen()">Сгенерировать ключ</button>
+  <div class="res" id="out">PRO-000000</div>
 </div>
-
-<div id="photo-viewer" onclick="closePhotoViewer()">
-  <img id="viewer-img" alt="Site Photo">
-  <button onclick="closePhotoViewer()">✕ Close Photo</button>
-</div>
-
-<header>
-  <div class="logo">⚡ MaxCut <span>FIELD PRO</span></div>
-  <div class="hdr-btns">
-    <button class="btn-sm btn-export" onclick="exportCSV()">📊 Excel / CSV</button>
-    <button class="btn-sm" onclick="showDeviceID()">🛡️</button>
-  </div>
-</header>
-
-<div class="nav-tabs">
-  <button class="nav-tab active" id="tab-punch" onclick="switchTab('punch')">📋 Punch List</button>
-  <button class="nav-tab" id="tab-calc" onclick="switchTab('calc')">🎛️ I&amp;C Loop &amp; Units</button>
-</div>
-
-<div class="container" id="view-punch">
-  <div class="stats">
-    <div class="stat-card"><div class="stat-num" id="st-total">0</div><div class="stat-lbl">Total</div></div>
-    <div class="stat-card"><div class="stat-num" id="st-open" style="color:#fbbf24">0</div><div class="stat-lbl">Open</div></div>
-    <div class="stat-card"><div class="stat-num" id="st-closed" style="color:#10b981">0</div><div class="stat-lbl">Done</div></div>
-  </div>
-  <div class="card">
-    <h3>+ Log Field Inspection / Punch Item</h3>
-    <div class="form-grid">
-      <input type="text" id="tag-in" placeholder="Tag ID (e.g. 10-PT-302)">
-      <select id="sys-in">
-        <option value="I&C / КИПиА">I&amp;C / КИПиА</option>
-        <option value="Piping / Трубопровод">Piping / Трубопровод</option>
-        <option value="Electrical / Электрика">Electrical / Электрика</option>
-        <option value="Mechanical / Механика">Mechanical / Механика</option>
-      </select>
-    </div>
-    <textarea id="note-in" placeholder="Description / Issue..."></textarea>
-    <div class="photo-row">
-      <label class="btn-photo" for="site-photo-input" id="photo-btn-label">📷 Attach Site Photo</label>
-      <input type="file" id="site-photo-input" accept="image/*" capture="environment" style="display:none" onchange="handleSitePhoto(event)">
-      <img id="preview-thumb" alt="Preview">
-    </div>
-    <button class="btn-add" onclick="addItem()">Save Record</button>
-  </div>
-  <div class="filter-bar">
-    <button class="f-btn active" onclick="setFilter('ALL',this)">All</button>
-    <button class="f-btn" onclick="setFilter('OPEN',this)">Open</button>
-    <button class="f-btn" onclick="setFilter('CLOSED',this)">Completed</button>
-  </div>
-  <div id="list"></div>
-</div>
-
-<div class="container" id="view-calc" style="display:none">
-  <div class="card">
-    <h3>🎛️ 4–20 mA Loop Check Calculator</h3>
-    <div class="form-grid">
-      <input type="number" id="lrv" placeholder="LRV (0)" value="0" oninput="calcLoop()">
-      <input type="number" id="urv" placeholder="URV (100)" value="100" oninput="calcLoop()">
-    </div>
-    <input type="number" id="ma-in" placeholder="mA (4.00 - 20.00)" value="12" step="0.01" oninput="calcLoop()">
-    <div class="calc-res" id="loop-out">50.0% | Value: 50.00</div>
-  </div>
-  <div class="card">
-    <h3>⏲️ Field Pressure Converter</h3>
-    <div class="form-grid">
-      <input type="number" id="press-val" value="10" oninput="calcPress()">
-      <select id="press-unit" onchange="calcPress()">
-        <option value="bar">bar</option>
-        <option value="kpa">kPa</option>
-        <option value="mpa">MPa</option>
-        <option value="psi">PSI</option>
-        <option value="kgf">kgf/cm²</option>
-      </select>
-    </div>
-    <div class="calc-res" id="press-out" style="font-size:13px;line-height:1.6">10.00 bar | 1000.0 kPa | 1.000 MPa<br>145.04 PSI | 10.20 kgf/cm²</div>
-  </div>
-</div>
-
 <script>
-const SECRET_SALT="ISHANGULY_MAXCUT_2026_VIP";
-const REMOTE_LICENSE_URL="./license.json";
-
-function getHardwareDeviceId(){
-  const raw=[screen.width,screen.height,screen.colorDepth,navigator.hardwareConcurrency||4,navigator.deviceMemory||4,navigator.platform||"mobile",Intl.DateTimeFormat().resolvedOptions().timeZone||"UTC"].join("|");
-  let hash=0;
-  for(let i=0;i<raw.length;i++){hash=((hash<<5)-hash)+raw.charCodeAt(i);hash|=0;}
-  return "MC-"+(Math.abs(hash%9000)+1000);
-}
-
-function computeExpectedKey(deviceId){
-  const str=deviceId+"::"+SECRET_SALT;
-  let h=0;
-  for(let i=0;i<str.length;i++){h=((h<<5)-h)+str.charCodeAt(i);h|=0;}
-  return "PRO-"+(Math.abs(h%900000)+100000);
-}
-
-const myDeviceId=getHardwareDeviceId();
-const expectedKey=computeExpectedKey(myDeviceId);
-document.getElementById("device-id-display").textContent=myDeviceId;
-
-let globalEnabled=true;
-
-async function checkGlobalSwitch(){
-  try{
-    const res=await fetch(REMOTE_LICENSE_URL+"?t="+Date.now(),{cache:"no-store"});
-    if(res.ok){
-      const data=await res.json();
-      globalEnabled=data.enabled!==false;
-      if(data.message)document.getElementById("lock-msg").innerHTML=data.message;
+  const SECRET_SALT = "ISHANGULY_" + "MAXCUT_2026_VIP";
+  function gen() {
+    const id = document.getElementById("dev-id").value.trim().toUpperCase();
+    if (!id) return;
+    const str = id + "::" + SECRET_SALT;
+    let h = 0;
+    for (let i = 0; i < str.length; i++) {
+      h = ((h << 5) - h) + str.charCodeAt(i);
+      h |= 0;
     }
-  }catch(e){}
-  evaluateAccess();
-}
-
-function evaluateAccess(){
-  const savedKey=localStorage.getItem("maxcut_personal_key");
-  const lockScreen=document.getElementById("lock-screen");
-  if(globalEnabled&&savedKey===expectedKey)lockScreen.classList.add("unlocked");
-  else lockScreen.classList.remove("unlocked");
-}
-
-function activatePersonalKey(){
-  const entered=document.getElementById("personal-key-in").value.trim().toUpperCase();
-  if(!globalEnabled){alert("System paused by owner.");return;}
-  if(entered===expectedKey){
-    localStorage.setItem("maxcut_personal_key",entered);
-    evaluateAccess();
-    alert("✅ Device Activated! Welcome to MaxCut Field Pro.");
-  }else{
-    alert("❌ Invalid key for Device ID "+myDeviceId);
+    const num = Math.abs(h % 900000) + 100000;
+    const key = "PRO-" + num;
+    document.getElementById("out").textContent = key;
+    navigator.clipboard?.writeText(key);
   }
-}
-
-function requestAllowance(platform){
-  const name=document.getElementById("requester-name").value.trim()||"Engineer";
-  const msg=`Hello Muhammetgurbanov Ishanguly Annaberdiyevich,\nI want to purchase MaxCut Field Pro.\n\nName: ${name}\nDevice ID: ${myDeviceId}\n\nPlease send payment details.`;
-  const enc=encodeURIComponent(msg);
-  const tgUrl = "https://" + "t.me/vepaly_online7?text=" + enc;
-const waUrl = "https://" + "wa.me/79818962355?text=" + enc;
-if(platform==="tg") window.open(tgUrl, "_blank");
-else window.open(waUrl, "_blank");
-
-}
-
-function showDeviceID(){alert(`🛡️ Licensed Device\nOwner: MUHAMMETGURBANOV ISHANGULY ANNABERDIYEVICH\nDevice ID: ${myDeviceId}`);}
-
-checkGlobalSwitch();
-setInterval(checkGlobalSwitch,60000);
-
-function switchTab(tab){
-  document.getElementById("tab-punch").classList.toggle("active",tab==="punch");
-  document.getElementById("tab-calc").classList.toggle("active",tab==="calc");
-  document.getElementById("view-punch").style.display=tab==="punch"?"block":"none";
-  document.getElementById("view-calc").style.display=tab==="calc"?"block":"none";
-}
-
-function calcLoop(){
-  const lrv=parseFloat(document.getElementById("lrv").value)||0;
-  const urv=parseFloat(document.getElementById("urv").value)||100;
-  const ma=parseFloat(document.getElementById("ma-in").value)||4;
-  const pct=((ma-4)/16)*100;
-  const val=lrv+((ma-4)/16)*(urv-lrv);
-  document.getElementById("loop-out").textContent=`${pct.toFixed(1)}% | Value: ${val.toFixed(2)}`;
-}
-
-function calcPress(){
-  const v=parseFloat(document.getElementById("press-val").value)||0;
-  const u=document.getElementById("press-unit").value;
-  let bar=v;
-  if(u==="kpa")bar=v/100;else if(u==="mpa")bar=v*10;else if(u==="psi")bar=v/14.5038;else if(u==="kgf")bar=v*0.980665;
-  document.getElementById("press-out").innerHTML=`${bar.toFixed(2)} bar | ${(bar*100).toFixed(1)} kPa | ${(bar/10).toFixed(3)} MPa<br>${(bar*14.5038).toFixed(2)} PSI | ${(bar*1.01972).toFixed(2)} kgf/cm²`;
-}
-
-let records=JSON.parse(localStorage.getItem("maxcut_field_records"))||[];
-let filter="ALL";
-let pendingPhotoData=null;
-
-function handleSitePhoto(e){
-  const file=e.target.files[0];if(!file)return;
-  const r=new FileReader();
-  r.onload=function(ev){
-    const img=new Image();
-    img.onload=function(){
-      const max=500;let w=img.width,h=img.height;
-      if(w>max||h>max){if(w>h){h=Math.round((h*max)/w);w=max;}else{w=Math.round((w*max)/h);h=max;}}
-      const c=document.createElement("canvas");c.width=w;c.height=h;
-      c.getContext("2d").drawImage(img,0,0,w,h);
-      pendingPhotoData=c.toDataURL("image/jpeg",0.65);
-      const t=document.getElementById("preview-thumb");t.src=pendingPhotoData;t.style.display="block";
-      document.getElementById("photo-btn-label").textContent="✅ Photo Attached";
-    };
-    img.src=ev.target.result;
-  };
-  r.readAsDataURL(file);
-}
-
-function viewPhoto(src){document.getElementById("viewer-img").src=src;document.getElementById("photo-viewer").classList.add("open");}
-function closePhotoViewer(){document.getElementById("photo-viewer").classList.remove("open");}
-
-function saveRecords(){
-  try{localStorage.setItem("maxcut_field_records",JSON.stringify(records));}catch(e){alert("Storage full! Export CSV.");}
-  render();
-}
-
-function addItem(){
-  const tag=document.getElementById("tag-in").value.trim().toUpperCase();
-  const sys=document.getElementById("sys-in").value;
-  const note=document.getElementById("note-in").value.trim();
-  if(!tag){alert("Enter Tag ID");return;}
-  const d=new Date();
-  const dt=d.toLocaleDateString()+" "+d.toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
-  records.unshift({id:Date.now(),tag,sys,note:note||"Inspection logged",photo:pendingPhotoData,status:"OPEN",date:dt});
-  document.getElementById("tag-in").value="";document.getElementById("note-in").value="";document.getElementById("site-photo-input").value="";
-  pendingPhotoData=null;document.getElementById("preview-thumb").style.display="none";
-  document.getElementById("photo-btn-label").textContent="📷 Attach Site Photo";
-  saveRecords();
-}
-
-function toggleStatus(id){
-  const item=records.find(r=>r.id===id);
-  if(item){item.status=item.status==="OPEN"?"CLOSED":"OPEN";saveRecords();}
-}
-
-function setFilter(f,btn){
-  filter=f;document.querySelectorAll(".f-btn").forEach(b=>b.classList.remove("active"));btn.classList.add("active");render();
-}
-
-function render(){
-  document.getElementById("st-total").textContent=records.length;
-  document.getElementById("st-open").textContent=records.filter(r=>r.status==="OPEN").length;
-  document.getElementById("st-closed").textContent=records.filter(r=>r.status==="CLOSED").length;
-  const listEl=document.getElementById("list");listEl.innerHTML="";
-  records.filter(r=>filter==="ALL"||r.status===filter).forEach(r=>{
-    const div=document.createElement("div");div.className="item"+(r.status==="CLOSED"?" closed":"");
-    const pHtml=r.photo?`<img class="item-photo" src="${r.photo}" onclick="viewPhoto('${r.photo}')">`:"";
-    div.innerHTML=`<div class="item-body"><div class="item-content"><div class="item-top"><span class="tag-title">${r.tag}</span><span class="sys-badge">${r.sys}</span></div><div class="item-note">${r.note}</div></div>${pHtml}</div><div class="item-foot"><span>${r.date}</span><button class="status-toggle ${r.status==="OPEN"?"st-open":"st-closed"}" onclick="toggleStatus(${r.id})">${r.status==="OPEN"?"⏳ OPEN":"✅ DONE"}</button></div>`;
-    listEl.appendChild(div);
-  });
-}
-
-function exportCSV(){
-  let csv="\uFEFFTag ID;System;Status;Photo;Notes;Date\n";
-  records.forEach(r=>{csv+=`"${r.tag}";"${r.sys}";"${r.status}";"${r.photo?"YES":"NO"}";"${r.note.replace(/"/g,'""')}";"${r.date}"\n`;});
-  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8;"}));
-  a.download="MaxCut_Report_"+new Date().toISOString().slice(0,10)+".csv";a.click();
-}
-
-render();
 </script>
 </body>
 </html>
